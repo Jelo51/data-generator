@@ -27,8 +27,8 @@ Les données générées ont servi de base à une analyse exploratoire complète
 ## Installation
 
 ```bash
-git clone https://github.com/Jelo51/Macro-dashboard.git
-cd synthetic-survey-generator
+git clone https://github.com/Jelo51/data-generator.git
+cd data-generator
 pip install pandas numpy
 ```
 
